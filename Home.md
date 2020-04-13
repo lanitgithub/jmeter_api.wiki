@@ -4,7 +4,7 @@
  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
  <meta name="Author" content="Made by 'tree'">
  <meta name="GENERATOR" content="$Version: $ tree v1.7.0 (c) 1996 - 2014 by Steve Baker, Thomas Moore, Francesc Rocher, Florian Sesser, Kyosuke Tokoro $">
- <title>Welcome to the jmeter_api wiki!</title>
+ <title>Directory Tree</title>
  <style type="text/css">
   <!-- 
   BODY { font-family : ariel, monospace, sans-serif; }
@@ -17,7 +17,7 @@
   .VERSION { font-size: small; font-family : arial, sans-serif; }
   .NORM  { color: black;  background-color: transparent;}
   .FIFO  { color: purple; background-color: transparent;}
-  .PY    { color: yellow; background-color: transparent;}
+  .CHAR  { color: yellow; background-color: transparent;}
   .DIR   { color: blue;   background-color: transparent;}
   .BLOCK { color: yellow; background-color: transparent;}
   .LINK  { color: aqua;   background-color: transparent;}
